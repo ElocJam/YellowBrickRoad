@@ -1,5 +1,7 @@
 package rocks.zipcode.dreamhouse;
 
+import javax.swing.JLayeredPane;
+
 /**
  * This class represents a simple picture. You can draw the picture using
  * the draw method. But wait, there's more: being an electronic picture, it
@@ -31,9 +33,18 @@ public class Picture
      */
     public void draw()
     {
+        sun = new Circle();
+        sun.changeColor("orange");
+        sun.moveHorizontal(180);
+        sun.moveVertical(-100);
+        sun.changeSize(200);
+        sun.makeVisible();
+
         wall = new Square();
-        wall.moveVertical(80);
-        wall.changeSize(100);
+        wall.changeColor("blue");
+        wall.moveVertical(500);
+        wall.moveHorizontal(-200);
+        wall.changeSize(1000);
         wall.makeVisible();
 
         window = new Square();
@@ -49,10 +60,10 @@ public class Picture
         roof.makeVisible();
 
         sun = new Circle();
-        sun.changeColor("yellow");
-        sun.moveHorizontal(180);
-        sun.moveVertical(-10);
-        sun.changeSize(60);
+        sun.changeColor("red");
+        sun.moveHorizontal(10);
+        sun.moveVertical(-100);
+        sun.changeSize(120);
         sun.makeVisible();
     }
 
