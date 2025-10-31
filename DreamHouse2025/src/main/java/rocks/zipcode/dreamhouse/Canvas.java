@@ -29,8 +29,8 @@ public class Canvas
     public static Canvas getCanvas()
     {
         if(canvasSingleton == null) {
-            canvasSingleton = new Canvas("BlueJ Shapes Demo", 800, 800, 
-                    Color.white);
+            canvasSingleton = new Canvas("BlueJ Shapes Demo", 1200, 800, 
+                    Color.cyan);
         }
         canvasSingleton.setVisible(true);
         return canvasSingleton;
@@ -139,9 +139,27 @@ public class Canvas
             graphic.setColor(Color.white);
         else if(colorString.equals("orange"))
             graphic.setColor(Color.orange);
+        else if(colorString.equals("gray"))
+            graphic.setColor(Color.gray);
+        else if(colorString.equals("brown"))
+            graphic.setColor(new Color(150, 75, 0));
+        else if(colorString.equals("cyan"))
+            graphic.setColor(new Color(0, 255, 255));
+        else if(colorString.equals("sadsky"))
+            graphic.setColor(new Color(115, 147, 179));
+        else if(colorString.equals("planter"))
+            graphic.setColor(new Color(0, 100, 0));
+        else if(colorString.equals("pink"))
+            graphic.setColor(new Color(255, 182, 193));
+        else if(colorString.equals("purple"))
+            graphic.setColor(new Color(48, 25, 52));
+        else if(colorString.equals("light red"))
+            graphic.setColor(new Color(255, 102, 102));
         else
             graphic.setColor(Color.black);
     }
+
+       
 
     /**
      * Wait for a specified number of milliseconds before finishing.
